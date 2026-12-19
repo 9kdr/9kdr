@@ -10,6 +10,7 @@ Known as eepymel, 9kdr, Mega, eepy, and meleeps on platforms I'm on.
 
 - **[Escacs](https://escacs.net)** — Tech conglomerate of many unrelated projects and products, co-owned with [Yuno](https://yuno.escacs.net)
 - **[DosLenguas](https://doslenguas.escacs.net)** — User-generated community language learning web app
+- **[Stack](https://stack.escacs.net)** — Local-first desktop app and CLI for reusable agent skills, UI components, styles, templates, and presets
 - **Alabaster Expedition** — 3D animated Minecraft series, written, animated, sound designed, and edited by me (coming soon)
 - **LevelUp** — Community platform, now merged into Escacs
 
